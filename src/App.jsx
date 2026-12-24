@@ -53,7 +53,7 @@ function App() {
         <div className="brand">
           <div className="brand-logo"><TramFront size={27}/></div>
           <div>
-            <h2>NPRU TRAM</h2>
+            <h2>NPRU SMART TRAM</h2>
             <span>SMART TRANSPORT</span>
           </div>
           <button className="close-menu" onClick={() => setMobileOpen(false)}>
